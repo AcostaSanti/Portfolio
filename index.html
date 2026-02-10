@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio profesional de desarrollador de software - Front-end, Back-end y Full-stack">
+    <title>Portfolio - Acosta Santiago </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">AS</a>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            
+            <!-- Texto -->
+            <div class="hero-content">
+            <h1 class="hero-title">Acosta Santiago</h1>
+            <p class="hero-subtitle">Software Developer</p>
+            <p class="hero-description">
+                Desarrollador apasionado por crear soluciones innovadoras y escalables. 
+                Especializado en desarrollo full-stack con experiencia en múltiples tecnologías 
+                y frameworks modernos.
+            </p>
+            <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+            </div>
+
+            <!-- Imagen -->
+            <div class="hero-image">
+            <img src="fotoPerfil.png" alt="Santiago Acosta">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Proyectos</h2>
+            <div class="projects-grid">
+                
+                <!-- Project Card 1 -->
+                <article class="project-card">
+                    <div class="card-content">
+                        <h3 class="card-title">CineBooking DB – Sistema de Reservas</h3>
+                        <p class="card-description">
+                            Sistema de gestión de reservas de cine con base relacional en PostgreSQL (PL/pgSQL), 
+                            validaciones con triggers y procedimientos almacenados, y una CLI en Go para automatizar
+                            la ejecución completa del TP. 
+                            Incluye exportación a JSON y modelo NoSQL en BoltDB para comparación.
+                        </p>
+                        
+                        <div class="technologies">
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">PL/pgSQL</span>
+                            <span class="tech-tag">Triggers</span>
+                            <span class="tech-tag">Stored Procedures</span>
+                            <span class="tech-tag">Go</span>
+                            <span class="tech-tag">BoltDB</span>
+                            <span class="tech-tag">JSON</span>
+                        </div>
+                        
+                        <div class="features">
+                            <h4>Características Implementadas:</h4>
+                            <ul>
+                                <li>Modelo relacional con PK/FK y validaciones de integridad</li>
+                                <li>Funciones: abrir_funcion, reservar_butaca, anular_reserva, comprar_butaca</li>
+                                <li>Trigger de envío de email simulado al registrar reservas</li>
+                                <li>Procedimiento de pruebas automatizadas: procesar_datos_de_prueba()</li>
+                                <li>CLI en Go con menú para ejecutar scripts y operaciones end-to-end</li>
+                                <li>Exportación a JSON y persistencia NoSQL en BoltDB para comparación</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card-links">
+                            <a href="https://github.com/AcostaSanti/CineBooking-DB" class="link-btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project Card 2 -->
+                <article class="project-card">
+                    <div class="card-content">
+                        <h3 class="card-title">StarShip</h3>
+                        <p class="card-description">
+                            Juego desarrollado en lenguaje ensamblador con enfoque educativo, 
+                            orientado al control de flujo, manejo de memoria y lógica de bajo nivel.
+                        </p>
+                        
+                        <div class="technologies">
+                            <span class="tech-tag">Assembly</span>
+                            <span class="tech-tag">Low-Level Programming</span>
+                            <span class="tech-tag">ASCII UI</span>
+                        </div>
+                        
+                        <div class="features">
+                            <h4>Características Implementadas:</h4>
+                            <ul>
+                                <li>Programación en lenguaje ensamblador</li>
+                                <li>Control de flujo y manejo de memoria</li>
+                                <li>Interacción con el usuario por consola</li>
+                                <li>Interfaz gráfica en ASCII Art</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card-links">
+                            <a href="https://github.com/AcostaSanti/StartShip" class="link-btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                 <!-- Project Card 3 -->
+                <article class="project-card">
+                    <div class="card-content">
+                        <h3 class="card-title">red-corporativa</h3>
+                        <p class="card-description">Diseño e implementación de una red corporativa 
+                            multi-sede segmentada por regiones y áreas, 
+                            enfocada en seguridad, fiabilidad y control de accesos.
+                        </p>
+                        
+                        <div class="technologies">
+                            <span class="tech-tag">Cisco Packet Tracer</span>
+                            <span class="tech-tag">Networking</span>
+                            <span class="tech-tag">VLAN</span>
+                            <span class="tech-tag">Routing</span>
+                            <span class="tech-tag">ACL</span>
+                        </div>
+                        
+                        <div class="features">
+                            <h4>Características Implementadas:</h4>
+                            <ul>
+                                <li>Topología multi-sede (Central, Buenos Aires y La Plata)</li>
+                                <li>Segmentación por VLAN y roles</li>
+                                <li>Routing estático y RIP</li>
+                                <li>Restricción de acceso entre VLANs</li>
+                                <li>Acceso exclusivo de Sistemas a servidores</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card-links">
+                            <a href="https://github.com/AcostaSanti/red-corporatativa-multisede" class="link-btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+             <!-- Project Card 4 -->
+                <article class="project-card">
+                    <div class="card-content">
+                        <h3 class="card-title">Visualizador de Algoritmos de Ordenamiento</h3>
+                        <p class="card-description"> Aplicación gráfica en <b>Python + Tkinter</b> para 
+                            visualizar paso a paso algoritmos de sorting,
+                            mostrando comparaciones, intercambios y estados 
+                            intermedios del arreglo mediante animaciones
+                            didácticas e interactivas.
+                        </p>
+                        
+                        <div class="technologies">
+                            <span class="tech-tag">Python 3</span>
+                            <span class="tech-tag">Tkinter</span>
+                            <span class="tech-tag">POO</span>
+                            <span class="tech-tag">Generators (yield)</span>
+                            <span class="tech-tag">Sorting</span>
+                            <span class="tech-tag">GUI</span>
+                        </div>
+                        
+                        <div class="features">
+                            <h4>Características Implementadas:</h4>
+                            <ul>
+                                <li>Generación de arreglos aleatorios</li>
+                                <li>Visualización gráfica con barras</li>
+                                <li>Colores para identificar comparaciones y swaps</li>
+                                <li>Controles de ejecución: Play, Pausa, Continuar y Reset</li>
+                                <li>Algoritmos: Bubble Sort, Selection Sort y Quick Sort</li>
+                                <li>Deshabilitación automática de botones durante la ejecución</li>
+                                <li>Animaciones paso a paso (modo educativo)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card-links">
+                            <a href="https://github.com/AcostaSanti/Visualizador-de-Algoritmos-de-Ordenamiento/tree/master" class="link-btn">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-content">
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <input type="text" name="_gotcha" style="display:none">
+
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre" maxlength="80">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Tu mensaje..." maxlength="1200"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+
+                        <p id="form-status" class="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <div class="social-links">
+                    <h3>Encuéntrame en</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/santiago-agustin-acosta-b83146225" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                            <span>LinkedIn</span>
+                        </a>
+                        
+                        <a href="https://github.com/AcostaSanti" class="social-link" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Santiago Agustin Acosta. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
