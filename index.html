@@ -3,211 +3,474 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio profesional de desarrollador de software - Front-end, Back-end y Full-stack">
-    <title>Portfolio - Acosta Santiago </title>
+    <meta name="description" content="Santiago Acosta — estudiante de Sistemas (UNGS) y desarrollador. C#/.NET, SQL, Python, Go, análisis de datos y videojuegos con Unity.">
+    <meta name="theme-color" content="#08111f">
+    <meta property="og:title" content="Santiago Acosta — Desarrollador">
+    <meta property="og:description" content="Backend, bases de datos, datos y videojuegos. Proyectos, formación y contacto.">
+    <meta property="og:type" content="website">
+    <title>Santiago Acosta — Desarrollador</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <a href="#home" class="logo">AS</a>
-            <ul class="nav-links">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#projects">Proyectos</a></li>
-                <li><a href="#contact">Contacto</a></li>
-            </ul>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
 
-    <!-- Hero Section -->
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="logo" aria-label="Inicio">AS<span>.</span></a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#education">Formación</a></li>
+                    <li><a href="#contact" class="nav-cta">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+    <!-- Hero -->
     <section id="home" class="hero">
         <div class="container hero-grid">
-            
-            <!-- Texto -->
             <div class="hero-content">
-            <h1 class="hero-title">Acosta Santiago</h1>
-            <p class="hero-subtitle">Software Developer</p>
-            <p class="hero-description">
-                Desarrollador apasionado por crear soluciones innovadoras y escalables. 
-                Especializado en desarrollo full-stack con experiencia en múltiples tecnologías 
-                y frameworks modernos.
-            </p>
-            <a href="#projects" class="btn btn-primary">Ver Proyectos</a>
+                <p class="eyebrow"><span class="dot"></span> Estudiante de Sistemas · UNGS</p>
+                <h1 class="hero-title">Santiago <span class="gradient-text">Acosta</span></h1>
+                <p class="hero-subtitle">Desarrollador con foco en backend, bases de datos y datos.</p>
+                <p class="hero-description">
+                    Programo en C#/.NET, Python, Java y Go, trabajo con SQL y PostgreSQL,
+                    y me gusta pasar de la idea a algo que funcione: desde un circuito de facturación
+                    con tests hasta un videojuego en equipo con Unity.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+                    <a href="#contact" class="btn btn-ghost">Contactame</a>
+                </div>
+                <ul class="hero-stats" aria-label="Datos rápidos">
+                    <li><strong>11</strong><span>proyectos</span></li>
+                    <li><strong>C1</strong><span>inglés</span></li>
+                    <li><strong>2026</strong><span>Técnico en Sistemas</span></li>
+                </ul>
             </div>
 
-            <!-- Imagen -->
             <div class="hero-image">
-            <img src="fotoPerfil.png" alt="Santiago Acosta">
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Proyectos</h2>
-            <div class="projects-grid">
-                
-                <!-- Project Card 1 -->
-                <article class="project-card">
-                    <div class="card-content">
-                        <h3 class="card-title">CineBooking DB – Sistema de Reservas</h3>
-                        <p class="card-description">
-                            Sistema de gestión de reservas de cine con base relacional en PostgreSQL (PL/pgSQL), 
-                            validaciones con triggers y procedimientos almacenados, y una CLI en Go para automatizar
-                            la ejecución completa del TP. 
-                            Incluye exportación a JSON y modelo NoSQL en BoltDB para comparación.
-                        </p>
-                        
-                        <div class="technologies">
-                            <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">SQL</span>
-                            <span class="tech-tag">PL/pgSQL</span>
-                            <span class="tech-tag">Triggers</span>
-                            <span class="tech-tag">Stored Procedures</span>
-                            <span class="tech-tag">Go</span>
-                            <span class="tech-tag">BoltDB</span>
-                            <span class="tech-tag">JSON</span>
-                        </div>
-                        
-                        <div class="features">
-                            <h4>Características Implementadas:</h4>
-                            <ul>
-                                <li>Modelo relacional con PK/FK y validaciones de integridad</li>
-                                <li>Funciones: abrir_funcion, reservar_butaca, anular_reserva, comprar_butaca</li>
-                                <li>Trigger de envío de email simulado al registrar reservas</li>
-                                <li>Procedimiento de pruebas automatizadas: procesar_datos_de_prueba()</li>
-                                <li>CLI en Go con menú para ejecutar scripts y operaciones end-to-end</li>
-                                <li>Exportación a JSON y persistencia NoSQL en BoltDB para comparación</li>
-                            </ul>
-                        </div>
-                        
-                        <div class="card-links">
-                            <a href="https://github.com/AcostaSanti/CineBooking-DB" class="link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project Card 2 -->
-                <article class="project-card">
-                    <div class="card-content">
-                        <h3 class="card-title">StarShip</h3>
-                        <p class="card-description">
-                            Juego desarrollado en lenguaje ensamblador con enfoque educativo, 
-                            orientado al control de flujo, manejo de memoria y lógica de bajo nivel.
-                        </p>
-                        
-                        <div class="technologies">
-                            <span class="tech-tag">Assembly</span>
-                            <span class="tech-tag">Low-Level Programming</span>
-                            <span class="tech-tag">ASCII UI</span>
-                        </div>
-                        
-                        <div class="features">
-                            <h4>Características Implementadas:</h4>
-                            <ul>
-                                <li>Programación en lenguaje ensamblador</li>
-                                <li>Control de flujo y manejo de memoria</li>
-                                <li>Interacción con el usuario por consola</li>
-                                <li>Interfaz gráfica en ASCII Art</li>
-                            </ul>
-                        </div>
-                        
-                        <div class="card-links">
-                            <a href="https://github.com/AcostaSanti/StartShip" class="link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-                 <!-- Project Card 3 -->
-                <article class="project-card">
-                    <div class="card-content">
-                        <h3 class="card-title">red-corporativa</h3>
-                        <p class="card-description">Diseño e implementación de una red corporativa 
-                            multi-sede segmentada por regiones y áreas, 
-                            enfocada en seguridad, fiabilidad y control de accesos.
-                        </p>
-                        
-                        <div class="technologies">
-                            <span class="tech-tag">Cisco Packet Tracer</span>
-                            <span class="tech-tag">Networking</span>
-                            <span class="tech-tag">VLAN</span>
-                            <span class="tech-tag">Routing</span>
-                            <span class="tech-tag">ACL</span>
-                        </div>
-                        
-                        <div class="features">
-                            <h4>Características Implementadas:</h4>
-                            <ul>
-                                <li>Topología multi-sede (Central, Buenos Aires y La Plata)</li>
-                                <li>Segmentación por VLAN y roles</li>
-                                <li>Routing estático y RIP</li>
-                                <li>Restricción de acceso entre VLANs</li>
-                                <li>Acceso exclusivo de Sistemas a servidores</li>
-                            </ul>
-                        </div>
-                        
-                        <div class="card-links">
-                            <a href="https://github.com/AcostaSanti/red-corporatativa-multisede" class="link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </article>
-             <!-- Project Card 4 -->
-                <article class="project-card">
-                    <div class="card-content">
-                        <h3 class="card-title">Visualizador de Algoritmos de Ordenamiento</h3>
-                        <p class="card-description"> Aplicación gráfica en <b>Python + Tkinter</b> para 
-                            visualizar paso a paso algoritmos de sorting,
-                            mostrando comparaciones, intercambios y estados 
-                            intermedios del arreglo mediante animaciones
-                            didácticas e interactivas.
-                        </p>
-                        
-                        <div class="technologies">
-                            <span class="tech-tag">Python 3</span>
-                            <span class="tech-tag">Tkinter</span>
-                            <span class="tech-tag">POO</span>
-                            <span class="tech-tag">Generators (yield)</span>
-                            <span class="tech-tag">Sorting</span>
-                            <span class="tech-tag">GUI</span>
-                        </div>
-                        
-                        <div class="features">
-                            <h4>Características Implementadas:</h4>
-                            <ul>
-                                <li>Generación de arreglos aleatorios</li>
-                                <li>Visualización gráfica con barras</li>
-                                <li>Colores para identificar comparaciones y swaps</li>
-                                <li>Controles de ejecución: Play, Pausa, Continuar y Reset</li>
-                                <li>Algoritmos: Bubble Sort, Selection Sort y Quick Sort</li>
-                                <li>Deshabilitación automática de botones durante la ejecución</li>
-                                <li>Animaciones paso a paso (modo educativo)</li>
-                            </ul>
-                        </div>
-                        
-                        <div class="card-links">
-                            <a href="https://github.com/AcostaSanti/Visualizador-de-Algoritmos-de-Ordenamiento/tree/master" class="link-btn">GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-
+                <div class="photo-frame">
+                    <img src="fotoPerfil.png" alt="Santiago Acosta" width="420" height="420">
+                </div>
+                <span class="floating-chip chip-1">C# · .NET</span>
+                <span class="floating-chip chip-2">SQL</span>
+                <span class="floating-chip chip-3">Unity</span>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <!-- Sobre mí -->
+    <section id="about" class="section about">
         <div class="container">
-            <h2 class="section-title">Contacto</h2>
+            <header class="section-head">
+                <p class="section-kicker">Sobre mí</p>
+                <h2 class="section-title">Entre el código y los datos</h2>
+            </header>
+
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        Estudio la Tecnicatura y la Licenciatura en Sistemas en la UNGS (el título de Técnico
+                        está previsto para diciembre de 2026) y soy Técnico en Informática desde 2021.
+                    </p>
+                    <p>
+                        Me muevo entre el desarrollo y los datos: modelé un circuito completo de
+                        compra, venta y facturación en C#/.NET con tests y CI, diseñé bases de datos con triggers y
+                        procedimientos almacenados, armé dashboards con Python y Power BI, y estoy desarrollando
+                        Último Tren, un videojuego multijugador en equipo con Unity, donde me encargo de las
+                        mecánicas y las misiones.
+                    </p>
+                    <p>
+                        También tengo una mirada de administración: en el Programa Tu Empleo diseñé plantillas
+                        en Excel para presupuestos, sueldos, costos fijos y costos de producción, con análisis de ROI.
+                        También analicé la inversión y la factibilidad de nuestro videojuego.
+                        Trabajo con Git, ramas por feature, documentación y pruebas automatizadas.
+                    </p>
+                </div>
+
+                <ul class="about-cards">
+                    <li class="info-card reveal">
+                        <h3>Backend y bases de datos</h3>
+                        <p>C#/.NET, LINQ, PostgreSQL, PL/pgSQL, triggers y stored procedures.</p>
+                    </li>
+                    <li class="info-card reveal">
+                        <h3>Datos y finanzas</h3>
+                        <p>EDA con Python, dashboards en Plotly Dash y Power BI, costos y ROI en Excel.</p>
+                    </li>
+                    <li class="info-card reveal">
+                        <h3>Equipo y proceso</h3>
+                        <p>Scrum, sprints, casos de prueba, Git y CI. Inglés avanzado (C1).</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <header class="section-head">
+                <p class="section-kicker">Skills</p>
+                <h2 class="section-title">Lo que uso</h2>
+            </header>
+
+            <div class="skills-grid">
+                <article class="skill-group reveal">
+                    <h3>Lenguajes</h3>
+                    <ul class="chips">
+                        <li>C#</li><li>Java</li><li>Python</li><li>Go</li><li>SQL / PL-pgSQL</li><li>C++</li><li>JavaScript</li><li>Assembly</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3>Backend y bases de datos</h3>
+                    <ul class="chips">
+                        <li>.NET</li><li>LINQ</li><li>PostgreSQL</li><li>MySQL</li><li>SQL avanzado</li><li>BoltDB (NoSQL)</li><li>Tests automatizados</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3>Datos y BI</h3>
+                    <ul class="chips">
+                        <li>pandas</li><li>Plotly Dash</li><li>Power BI</li><li>Excel</li><li>Jupyter</li><li>EDA</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3>Web</h3>
+                    <ul class="chips">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3>Videojuegos</h3>
+                    <ul class="chips">
+                        <li>Unity</li><li>C#</li><li>Multijugador</li><li>Mecánicas y misiones</li><li>Scrum</li><li>Casos de prueba</li>
+                    </ul>
+                </article>
+                <article class="skill-group reveal">
+                    <h3>Herramientas y redes</h3>
+                    <ul class="chips">
+                        <li>Git / GitHub</li><li>GitLab CI</li><li>VS Code</li><li>Cisco Packet Tracer</li><li>VLAN · ACL · RIP</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <header class="section-head">
+                <p class="section-kicker">Proyectos</p>
+                <h2 class="section-title">Cosas que construí</h2>
+            </header>
+
+            <div class="filters" role="group" aria-label="Filtrar proyectos">
+                <button class="filter is-active" data-filter="all">Todos</button>
+                <button class="filter" data-filter="backend">Backend y BD</button>
+                <button class="filter" data-filter="datos">Datos y finanzas</button>
+                <button class="filter" data-filter="juegos">Juegos</button>
+                <button class="filter" data-filter="web">Web</button>
+                <button class="filter" data-filter="redes">Redes</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+
+                <!-- 1. Circuito C#/.NET -->
+                <article class="project-card" data-cat="backend">
+                    <div class="media media-backend">
+                        <img data-img="img/facturacion" alt="Ilustración abstracta de un circuito de pedidos y facturación" loading="lazy">
+                        <span class="badge">Prueba técnica</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Circuito de Compra, Venta y Facturación</h3>
+                        <p class="card-description">
+                            Solución en C#/.NET que modela clientes, pedidos, recibos y facturas con validaciones
+                            de negocio y excepciones propias, a partir de una base que solo soportaba un único caso.
+                        </p>
+                        <ul class="highlights">
+                            <li>28 tests automatizados y pipeline de CI en GitLab (lint, build, test)</li>
+                            <li>Reemplazo de consultas LINQ frágiles por búsquedas seguras</li>
+                            <li>Trabajo por fases con ramas de feature y documentación en README</li>
+                        </ul>
+                        <ul class="tags"><li>C#</li><li>.NET</li><li>LINQ</li><li>GitLab CI</li><li>Git</li></ul>
+                        <div class="card-links"><span class="note">Repositorio privado</span></div>
+                    </div>
+                </article>
+
+                <!-- 2. Videojuego Unity -->
+                <article class="project-card" data-cat="juegos">
+                    <div class="media media-juegos">
+                        <img data-img="img/unity-juego" alt="Ilustración de un videojuego en desarrollo con Unity" loading="lazy">
+                        <span class="badge">En desarrollo</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Último Tren — juego multijugador en Unity</h3>
+                        <p class="card-description">
+                            Videojuego multijugador ambientado en Smoke City («Escapá si podés»), desarrollado en equipo
+                            en el Laboratorio de Software (UNGS). Mi rol: desarrollador de mecánicas y misiones.
+                        </p>
+                        <ul class="highlights">
+                            <li>Mecánicas y misiones programadas en C# sobre Unity</li>
+                            <li>Scrum con sprints, informes de sprint, casos de prueba y seguimiento de defectos</li>
+                            <li>Análisis de inversión y ROI para evaluar la factibilidad del proyecto</li>
+                        </ul>
+                        <ul class="tags"><li>Unity</li><li>C#</li><li>Multijugador</li><li>Scrum</li><li>ROI</li></ul>
+                    </div>
+                </article>
+
+                <!-- 3. CineBooking -->
+                <article class="project-card" data-cat="backend">
+                    <div class="media media-backend">
+                        <img data-img="img/cinebooking" alt="Ilustración de una sala de cine y una base de datos" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">CineBooking DB — Sistema de Reservas</h3>
+                        <p class="card-description">
+                            Gestión de reservas de cine con base relacional en PostgreSQL, validaciones con triggers
+                            y procedimientos almacenados, y una CLI en Go que ejecuta todo el flujo.
+                        </p>
+                        <ul class="highlights">
+                            <li>Modelo con PK/FK y funciones: abrir función, reservar, anular y comprar butaca</li>
+                            <li>Trigger de email simulado y procedimiento de pruebas automatizadas</li>
+                            <li>Exportación a JSON y modelo NoSQL en BoltDB para comparar</li>
+                        </ul>
+                        <ul class="tags"><li>PostgreSQL</li><li>PL/pgSQL</li><li>Triggers</li><li>Go</li><li>BoltDB</li><li>JSON</li></ul>
+                        <div class="card-links"><a href="https://github.com/AcostaSanti/CineBooking-DB" class="link-btn repo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>Ver repositorio</a></div>
+                    </div>
+                </article>
+
+                <!-- 4. Netflix -->
+                <article class="project-card" data-cat="datos">
+                    <div class="media media-datos">
+                        <img data-img="img/netflix-analytics" alt="Ilustración de gráficos y un dashboard de análisis de datos" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Análisis de datos de Netflix</h3>
+                        <p class="card-description">
+                            Proyecto de análisis de datos de punta a punta sobre el catálogo de Netflix:
+                            limpieza, análisis exploratorio y un dashboard interactivo.
+                        </p>
+                        <ul class="highlights">
+                            <li>Limpieza y transformación del dataset con pandas</li>
+                            <li>Análisis exploratorio (EDA) con visualizaciones</li>
+                            <li>Dashboard interactivo con Plotly Dash</li>
+                        </ul>
+                        <ul class="tags"><li>Python</li><li>pandas</li><li>Plotly Dash</li><li>Jupyter</li></ul>
+                    </div>
+                </article>
+
+                <!-- 5. E-commerce analytics -->
+                <article class="project-card" data-cat="datos">
+                    <div class="media media-datos">
+                        <img data-img="img/ecommerce-analytics" alt="Ilustración de indicadores de ventas y un panel de KPIs" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">E-commerce Sales Analytics</h3>
+                        <p class="card-description">
+                            Análisis de ventas de un e-commerce: preparación y validación de los datos con SQL y
+                            un tablero de KPIs en Power BI.
+                        </p>
+                        <ul class="highlights">
+                            <li>Validación de datos con consultas SQL</li>
+                            <li>Dashboard de KPIs en Power BI</li>
+                            <li>Trabajo organizado por sprints</li>
+                        </ul>
+                        <ul class="tags"><li>SQL</li><li>Power BI</li><li>Python</li><li>KPIs</li></ul>
+                    </div>
+                </article>
+
+                <!-- 6. Proyecto empresarial / finanzas -->
+                <article class="project-card" data-cat="datos">
+                    <div class="media media-datos">
+                        <img data-img="img/finanzas-excel" alt="Ilustración de planillas de costos y presupuesto" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Proyecto empresarial: costos y ROI</h3>
+                        <p class="card-description">
+                            En el Programa Tu Empleo (Fundación Empujar) integré un equipo que propuso y elaboró
+                            un proyecto empresarial, con asesoramiento de profesionales de Administración.
+                        </p>
+                        <ul class="highlights">
+                            <li>Plantillas en Excel para presupuestos y sueldos</li>
+                            <li>Costos fijos y costos de producción unitarios y totales</li>
+                            <li>Análisis de retorno de inversión (ROI)</li>
+                        </ul>
+                        <ul class="tags"><li>Excel</li><li>Presupuestos</li><li>Costos</li><li>ROI</li></ul>
+                    </div>
+                </article>
+
+                <!-- 7. Archivo 09 -->
+                <article class="project-card" data-cat="juegos web">
+                    <div class="media media-juegos">
+                        <img data-img="img/archivo-09" alt="Ilustración de un expediente misterioso sobre un escritorio" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Archivo 09 — juego de misterio</h3>
+                        <p class="card-description">
+                            Juego web de acertijos, relajado, para jugar en grupo con un solo celular. Diseñado como
+                            PWA que funciona sin conexión, con misiones, pistas y guardado de progreso. Desarrollado
+                            con asistencia de IA.
+                        </p>
+                        <ul class="highlights">
+                            <li>React + TypeScript + Vite, instalable y offline</li>
+                            <li>Respuestas normalizadas y hasheadas, pistas escalonadas</li>
+                            <li>Misiones individuales y grupales con pruebas de juego reales</li>
+                        </ul>
+                        <ul class="tags"><li>React</li><li>TypeScript</li><li>Vite</li><li>PWA</li><li>Netlify</li></ul>
+                        <div class="card-links"><a href="https://archive009.netlify.app" class="link-btn live" target="_blank" rel="noopener">Probar el juego<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                    </div>
+                </article>
+
+                <!-- 8. Amber & Oud -->
+                <article class="project-card" data-cat="web">
+                    <div class="media media-web">
+                        <img data-img="img/amber-oud" alt="Ilustración de frascos de perfume árabe sobre fondo cálido" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Amber &amp; Oud — catálogo de perfumes</h3>
+                        <p class="card-description">
+                            Sitio web para mi emprendimiento de perfumes árabes: catálogo por marcas y un quiz
+                            que recomienda perfumes según gustos, con stock y precios editables desde una planilla.
+                        </p>
+                        <ul class="highlights">
+                            <li>40 perfumes, páginas de marca y quiz de 6 preguntas</li>
+                            <li>Stock y precios desde Google Sheets (CSV) editables desde el celular</li>
+                            <li>Botón de contacto por WhatsApp y despliegue en Netlify</li>
+                        </ul>
+                        <ul class="tags"><li>React</li><li>Vite</li><li>Tailwind</li><li>Google Sheets</li><li>Netlify</li></ul>
+                        <div class="card-links"><a href="https://loquacious-longma-288af8.netlify.app/" class="link-btn live" target="_blank" rel="noopener">Ver el sitio<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+                    </div>
+                </article>
+
+                <!-- 9. Red corporativa -->
+                <article class="project-card" data-cat="redes">
+                    <div class="media media-redes">
+                        <img data-img="img/red-corporativa" alt="Ilustración de una red corporativa con tres sedes conectadas" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Red corporativa multi-sede</h3>
+                        <p class="card-description">
+                            Diseño e implementación de una red con tres sedes (Central, Buenos Aires y La Plata),
+                            segmentada por áreas y enfocada en seguridad y control de accesos.
+                        </p>
+                        <ul class="highlights">
+                            <li>Segmentación por VLAN y roles</li>
+                            <li>Routing estático y RIP</li>
+                            <li>ACL: acceso a servidores exclusivo del área de Sistemas</li>
+                        </ul>
+                        <ul class="tags"><li>Cisco Packet Tracer</li><li>VLAN</li><li>Routing</li><li>ACL</li></ul>
+                        <div class="card-links"><a href="https://github.com/AcostaSanti/red-corporatativa-multisede" class="link-btn repo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>Ver repositorio</a></div>
+                    </div>
+                </article>
+
+                <!-- 10. Visualizador -->
+                <article class="project-card" data-cat="backend">
+                    <div class="media media-backend">
+                        <img data-img="img/visualizador" alt="Ilustración de barras ordenándose paso a paso" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Visualizador de algoritmos de ordenamiento</h3>
+                        <p class="card-description">
+                            Aplicación gráfica en Python + Tkinter que anima paso a paso Bubble, Selection y Quick Sort,
+                            mostrando comparaciones, intercambios y estados intermedios.
+                        </p>
+                        <ul class="highlights">
+                            <li>Controles de Play, Pausa, Continuar y Reset</li>
+                            <li>Colores para comparaciones e intercambios</li>
+                            <li>Animación implementada con generadores (yield)</li>
+                        </ul>
+                        <ul class="tags"><li>Python</li><li>Tkinter</li><li>POO</li><li>Generators</li></ul>
+                        <div class="card-links"><a href="https://github.com/AcostaSanti/Visualizador-de-Algoritmos-de-Ordenamiento/tree/master" class="link-btn repo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>Ver repositorio</a></div>
+                    </div>
+                </article>
+
+                <!-- 11. StarShip -->
+                <article class="project-card" data-cat="juegos">
+                    <div class="media media-juegos">
+                        <img data-img="img/starship" alt="Ilustración de una nave espacial en estilo terminal retro" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">StarShip — juego en Assembly</h3>
+                        <p class="card-description">
+                            Juego educativo en lenguaje ensamblador, orientado al control de flujo, el manejo de memoria
+                            y la lógica de bajo nivel.
+                        </p>
+                        <ul class="highlights">
+                            <li>Interacción por consola</li>
+                            <li>Interfaz en ASCII Art</li>
+                        </ul>
+                        <ul class="tags"><li>Assembly</li><li>Bajo nivel</li><li>ASCII UI</li></ul>
+                        <div class="card-links"><a href="https://github.com/AcostaSanti/StartShip" class="link-btn repo" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>Ver repositorio</a></div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Formación -->
+    <section id="education" class="section education">
+        <div class="container">
+            <header class="section-head">
+                <p class="section-kicker">Formación</p>
+                <h2 class="section-title">Dónde aprendí</h2>
+            </header>
+
+            <ol class="timeline">
+                <li class="timeline-item reveal">
+                    <span class="timeline-date">2022 — actualidad</span>
+                    <h3>Tecnicatura y Licenciatura en Sistemas</h3>
+                    <p>Universidad Nacional de General Sarmiento. Título de Técnico previsto para diciembre de 2026.</p>
+                </li>
+                <li class="timeline-item reveal">
+                    <span class="timeline-date">Feb — Jul 2026</span>
+                    <h3>Programa Tu Empleo</h3>
+                    <p>Fundación Empujar · 140 horas. Competencias laborales y proyecto empresarial en equipo.</p>
+                </li>
+                <li class="timeline-item reveal">
+                    <span class="timeline-date">Mar — May 2026</span>
+                    <h3>Cursos de Data y SQL (con certificado)</h3>
+                    <p>Fundamentos de data analytics (2,1 h) · Introducción a SQL (4,7 h) · Consultas avanzadas con SQL (4,4 h).</p>
+                </li>
+                <li class="timeline-item reveal">
+                    <span class="timeline-date">2021</span>
+                    <h3>Técnico en Informática</h3>
+                    <p>E.E.S.T. N°1 “Gral. Manuel N. Savio”, El Talar.</p>
+                </li>
+                <li class="timeline-item reveal">
+                    <span class="timeline-date">2021</span>
+                    <h3>Inglés avanzado (C1)</h3>
+                    <p>Certificado en 2021.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <header class="section-head">
+                <p class="section-kicker">Contacto</p>
+                <h2 class="section-title">Hablemos</h2>
+                <p class="section-sub">Abierto a oportunidades como desarrollador Jr. y en datos. Escribime y te respondo a la brevedad.</p>
+            </header>
+
             <div class="contact-content">
-                
                 <div class="contact-form-wrapper">
                     <form class="contact-form" id="contact-form">
-                        <input type="text" name="_gotcha" style="display:none">
+                        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 
                         <div class="form-group">
                             <label for="name">Nombre</label>
@@ -224,24 +487,24 @@
                             <textarea id="message" name="message" rows="6" required placeholder="Tu mensaje..." maxlength="1200"></textarea>
                         </div>
 
-                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
 
                         <p id="form-status" class="form-status" aria-live="polite"></p>
                     </form>
                 </div>
 
                 <div class="social-links">
-                    <h3>Encuéntrame en</h3>
+                    <h3>Encontrame en</h3>
                     <div class="social-icons">
-                        <a href="https://www.linkedin.com/in/santiago-agustin-acosta-b83146225" class="social-link" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
+                        <a href="https://www.linkedin.com/in/santiago-agustin-acosta-b83146225" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                 <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                             </svg>
                             <span>LinkedIn</span>
                         </a>
-                        
-                        <a href="https://github.com/AcostaSanti" class="social-link" aria-label="GitHub">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
+
+                        <a href="https://github.com/AcostaSanti" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                 <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
                             </svg>
                             <span>GitHub</span>
@@ -251,13 +514,15 @@
             </div>
         </div>
     </section>
-    <script src="script.js"></script>
-    <!-- Footer -->
+
+    </main>
+
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Santiago Agustin Acosta. Todos los derechos reservados.</p>
+            <p>&copy; 2026 Santiago Agustín Acosta</p>
         </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
